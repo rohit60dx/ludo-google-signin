@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>1081095911354-otnhafgs05ho0jht2krh0g23v14686t3.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.1081095911354-otnhafgs05ho0jht2krh0g23v14686t3</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBCb6kChnk1_Kvmff8IBdjd1LkpmNX5MH0</string>
+	<key>GCM_SENDER_ID</key>
+	<string>1081095911354</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.ludo</string>
+	<key>PROJECT_ID</key>
+	<string>ludo-9baa5</string>
+	<key>STORAGE_BUCKET</key>
+	<string>ludo-9baa5.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:1081095911354:ios:f4ebb817fe562308b44f83</string>
+</dict>
+</plist>
